@@ -1,0 +1,262 @@
+/* Menetapkan font dan susunan ke tengah skrin */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef5fc; /* Warna latar belakang biru pastel yang sangat lembut */
+    margin: 0;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+    color: #4a5568;
+}
+
+/* Tajuk Halaman (H2) */
+h2 {
+    color: #5a8bae; /* Biru pastel gelap sedikit untuk kontra */
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Rekabentuk Borang (Login, Register, Update) */
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px; /* Bucu bulat */
+    box-shadow: 0 8px 24px rgba(180, 205, 230, 0.4); /* Bayang biru pastel lembut */
+    border: 2px solid #d0e1fd; /* Garisan tepi biru lembut */
+    width: 100%;
+    max-width: 360px;
+    transition: all 0.3s ease;
+}
+
+/* Kesan fokus manja bila borang di hover */
+form:hover {
+    box-shadow: 0 12px 28px rgba(180, 205, 230, 0.6);
+}
+
+/* Label borang yang kemas */
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    color: #627d98;
+    font-size: 14px;
+    margin-left: 4px;
+}
+
+/* Ruang input dan select yang lembut */
+form input[type="text"],
+form input[type="password"],
+form select {
+    width: 100%;
+    padding: 10px 14px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 2px solid #e1ecf7;
+    border-radius: 10px;
+    background-color: #f7faff;
+    font-size: 14px;
+    color: #4a5568;
+    box-sizing: border-box;
+    transition: all 0.25s ease;
+}
+
+/* Efek bersinar bila klik pada kotak input */
+form input[type="text"]:focus,
+form input[type="password"]:focus,
+form select:focus {
+    border-color: #9ec5fe;
+    background-color: #ffffff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(158, 197, 254, 0.5);
+}
+
+/* Kotak input Read-Only (Matrik pada Update form) */
+form input[readonly] {
+    background-color: #e9f0f8;
+    border-color: #d6e2f0;
+    color: #829ab1;
+    cursor: not-allowed;
+}
+
+/* Butang Submit / Login / Register yang estetik */
+form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #a8cdfc; /* Warna butang biru pastel */
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 12px rgba(168, 205, 252, 0.4);
+    transition: all 0.2s ease;
+    margin-top: 10px;
+}
+
+/* Kesan bila butang di-hover (tukar warna sikit dan naik ke atas sikit) */
+form input[type="submit"]:hover {
+    background-color: #8bbaf7;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(139, 186, 247, 0.5);
+}
+
+form input[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* Rekabentuk Jadual (Read Page) supaya estetik di tengah skrin */
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    max-width: 750px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden; /* Supaya bucu table kekal bulat */
+    box-shadow: 0 8px 20px rgba(180, 205, 230, 0.3);
+    border: 2px solid #d0e1fd;
+    margin-top: 25px;
+}
+
+/* Pembahagi bahagian kepala jadual (Header) */
+table th {
+    background-color: #dbe9f9; /* Kepala jadual biru pastel segar */
+    color: #486581;
+    font-weight: 700;
+    padding: 14px 16px;
+    font-size: 15px;
+    border: none;
+}
+
+/* Kandungan sel jadual */
+table td {
+    padding: 12px 16px;
+    color: #486581;
+    border-bottom: 1px solid #e6effa;
+    font-size: 14px;
+}
+
+/* Kesan baris berselang-seli */
+table tr:nth-child(even) td {
+    background-color: #f7faff;
+}
+
+/* Kesan highlight lembut bila tetikus lalu atas baris jadual */
+table tr:hover td {
+    background-color: #edf4fc;
+}
+
+/* Menghilangkan garisan bawah pada sel terakhir */
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Pautan teks (Links) */
+p, a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #7aa7df;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #5587c9;
+    text-decoration: underline;
+}
+
+/* Gaya khas butang tindakan Update & Delete di dalam jadual */
+table td a {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Butang Update kecil */
+table td a[href*="updateform.php"] {
+    background-color: #e3effd;
+    color: #4a8ae7;
+}
+table td a[href*="updateform.php"]:hover {
+    background-color: #cfe3fc;
+}
+
+/* Butang Delete kecil */
+table td a[href*="delete.php"] {
+    background-color: #ffeef0;
+    color: #f05260;
+}
+table td a[href*="delete.php"]:hover {
+    background-color: #ffdce0;
+}
+
+/* Mesej ralat kegagalan log masuk (Figure 6) */
+.error-message {
+    background-color: #ffeef0;
+    color: #f05260;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px 25px;
+    border-radius: 12px;
+    border: 2px solid #ffdce0;
+    box-shadow: 0 6px 16px rgba(240, 82, 96, 0.1);
+    max-width: 400px;
+}
+.error-message a {
+    color: #f05260;
+    text-decoration: underline;
+}
+
+/* --- Tambahan/Ubahsuai pada style.css --- */
+
+/* Memastikan pautan daftar mempunyai garisan bawah yang jelas sejak awal */
+.register-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: #7aa7df;
+    text-decoration: underline; /* Sentiasa bergaris bawah supaya orang perasan */
+    transition: color 0.2s ease;
+}
+
+.register-link:hover {
+    color: #5587c9;
+}
+
+/* Mengubah suai butang Logout menjadi sebuah kotak */
+.logout-btn {
+    display: inline-block;
+    margin-top: 25px; /* Memberi jarak dari jadual di atasnya */
+    padding: 10px 20px;
+    background-color: #ffeef0; /* Warna pink/merah lembut pastel */
+    color: #f05260;
+    border: 2px solid #ffdce0;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none; /* Buang garisan bawah teks biasa */
+    box-shadow: 0 4px 12px rgba(240, 82, 96, 0.1);
+    transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+    background-color: #ffdce0;
+    color: #d94150;
+    text-decoration: none; /* Kekalkan tanpa garisan bawah semasa di-hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(240, 82, 96, 0.2);
+}
+
+.logout-btn:active {
+    transform: translateY(0);
+}
